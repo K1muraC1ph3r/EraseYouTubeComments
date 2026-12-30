@@ -10,4 +10,4 @@ Click the Console tab at the top of that panel.
 
 Allow pasting. Brave and Chrome block pasting into the console the first time and show a warning. Type allow pasting and press Enter.
 
-Paste the script and press Enter.
+Paste the code from the comment_terminator script and press Enter.
