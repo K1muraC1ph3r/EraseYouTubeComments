@@ -26,7 +26,7 @@ Each button it clicks gets marked, so if a delete fails, the script moves on ins
 1. **Open your comment history.** On a computer, go to [myactivity.google.com/page?page=youtube_comments](https://myactivity.google.com/page?page=youtube_comments) and sign in. You'll see a list of your YouTube comments, newest first, each with an X on the right.
 2. **Open the developer console.** Press **F12**. A panel opens on the side or bottom of the window. Click the **Console** tab at the top of that panel.
 3. **Allow pasting.** Chrome, Brave, and Edge block pasting into the console the first time and show a warning. Type `allow pasting` and press **Enter**.
-4. **Run the script.** Copy everything in [`delete-youtube-comments.js`](delete-youtube-comments.js), paste it into the console, and press **Enter**.
+4. **Run the script.** Copy everything in [`delete-youtube-comments.js`](comment_terminator.js), paste it into the console, and press **Enter**.
 5. **Let it run.** Comments disappear from the list one by one, and the console logs a running count. Keep the tab open and in front while it works.
 6. **Check the results.** When the console says `Finished`, refresh the page. If any comments are left, run the script again.
 
